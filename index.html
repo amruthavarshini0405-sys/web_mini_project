@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kithab Corner Bookshop</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #fbf7ef;
+      color: #28372d;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 20px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #e6dfd2;
+    }
+
+    .logo {
+      color: #294b37;
+      font: bold 25px Georgia, serif;
+    }
+
+    nav { display: flex; gap: 22px; }
+    nav a { color: #39473b; text-decoration: none; }
+    nav a:hover, footer a:hover { color: #e7bd83; }
+
+    .hero {
+      padding: 65px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 35px;
+      background: #e8eddf;
+    }
+
+    .hero h1 {
+      margin: 12px 0;
+      font: bold 52px Georgia, serif;
+    }
+
+    .hero h1 span { color: #b46d43; font-style: italic; }
+    .hero p { color: #697267; line-height: 1.7; }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 13px 20px;
+      border-radius: 4px;
+      background: #294b37;
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero img {
+      width: 230px;
+      height: 270px;
+      object-fit: cover;
+      border-radius: 45% 45% 5px 5px;
+      box-shadow: 10px 12px 20px #28372d33;
+    }
+
+    main { padding: 45px 8%; }
+    h2 { font: 34px Georgia, serif; }
+
+    .books {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      padding: 12px;
+      border-radius: 7px;
+      background: white;
+      box-shadow: 0 5px 18px #28372d12;
+    }
+
+    .cover {
+      height: 210px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      font-family: Georgia, serif;
+    }
+
+    .cover small {
+      font: 10px Arial, sans-serif;
+      letter-spacing: 2px;
+    }
+
+    .cover strong {
+      font-size: 23px;
+      line-height: 1.1;
+    }
+
+    .cover-one { background: #bb7050; color: #fff2d5; }
+    .cover-two { background: #667c59; color: #fff2d5; }
+    .cover-three { background: #809e9b; color: #183b3b; }
+    .cover-four { background: #d2ad55; color: #394635; }
+
+    .card h3 {
+      margin: 13px 0 4px;
+      font: bold 17px Georgia, serif;
+    }
+
+    .author { color: #777; font-size: 14px; }
+    .price { color: #294b37; font-weight: bold; }
+
+    footer {
+      padding: 30px 8%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 22px;
+      background: #294b37;
+      color: white;
+    }
+
+    footer h3 { margin: 0 0 10px; font: 20px Georgia, serif; }
+    footer p { margin: 6px 0; color: #e4e9df; font-size: 14px; }
+    footer a { color: #f3d19c; }
+
+    @media (max-width: 700px) {
+      header { align-items: flex-start; flex-direction: column; gap: 15px; }
+      nav { flex-wrap: wrap; gap: 16px; }
+      .hero { padding: 42px 8%; flex-direction: column; align-items: flex-start; }
+      .hero h1 { font-size: 42px; }
+      .hero img { align-self: center; }
+      .books { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 400px) {
+      .cover { height: 180px; padding: 12px; }
+      .cover strong { font-size: 19px; }
+      .card h3 { font-size: 15px; }
+    }
+  </style>
+</head>
+
+<body>
+  <header id="home">
+    <div class="logo">📚 Kithab Corner</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#books">Books</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <small>INDIA'S LITTLE BOOK NOOK</small>
+      <h1>Find a story.<br><span>Find yourself.</span></h1>
+      <p>Lovely reads for rainy afternoons, chai breaks and every adventure.</p>
+      <a class="button" href="#books">Explore books →</a>
+    </div>
+
+    <img
+      src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=85"
+      alt="A collection of books"
+    >
+  </section>
+
+  <main id="books">
+    <h2>Picked for your next chapter</h2>
+
+    <section class="books">
+      <article class="card">
+        <div class="cover cover-one">
+          <small>A NOVEL</small>
+          <strong>THE<br>QUIET<br>BETWEEN</strong>
+          <small>ELENA MARLOWE</small>
+        </div>
+        <h3>The Quiet Between</h3>
+        <p class="author">Elena Marlowe</p>
+        <p class="price">₹499</p>
+      </article>
+
+      <article class="card">
+        <div class="cover cover-two">
+          <small>CLARE KEEGAN</small>
+          <strong>SMALL<br>THINGS<br>LIKE THESE</strong>
+          <small>A NOVEL</small>
+        </div>
+        <h3>Small Things Like These</h3>
+        <p class="author">Claire Keegan</p>
+        <p class="price">₹399</p>
+      </article>
+
+      <article class="card">
+        <div class="cover cover-three">
+          <small>ADA LIMÓN</small>
+          <strong>BRIGHT<br>DEAD<br>THINGS</strong>
+          <small>POEMS</small>
+        </div>
+        <h3>Bright Dead Things</h3>
+        <p class="author">Ada Limón</p>
+        <p class="price">₹449</p>
+      </article>
+
+      <article class="card">
+        <div class="cover cover-four">
+          <small>MATT HAIG</small>
+          <strong>THE<br>COMFORT<br>BOOK</strong>
+          <small>NOTES ON HOPE</small>
+        </div>
+        <h3>The Comfort Book</h3>
+        <p class="author">Matt Haig</p>
+        <p class="price">₹525</p>
+      </article>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div>
+      <h3>Kithab Corner</h3>
+      <p>Made with ♥ for readers across India.</p>
+    </div>
+
+    <div>
+      <h3>Visit Us</h3>
+      <p>24 Reader's Lane, Bandra West</p>
+      <p>Mumbai, Maharashtra 400050, India</p>
+    </div>
+
+    <div>
+      <h3>Contact Us</h3>
+      <p>Email: <a href="mailto:hello@kithabcorner.example">hello@kithabcorner.example</a></p>
+      <p>Phone: +91 9876543210</p>
+    </div>
+  </footer>
+</body>
+</html>
